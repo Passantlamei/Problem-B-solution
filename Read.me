@@ -1,0 +1,47 @@
+Term Project: Programming Languages Concepts
+Python & Swift, Problem B (Shuffle String)
+
+Student: Bassant Abd Lamei
+Course: Fall 2025
+
+Project Overview
+
+This project compares two programming languages, Python and Swift, by implementing the same algorithmic problem in both languages.
+
+I selected Problem B:
+
+Given a string s and an integer array indices of the same length, each character in s must be moved to the position specified in indices[i].
+and return the correctly shuffled string.
+
+Example as it given
+
+s = "art"
+indices = [1, 0, 2]
+Output = "rat"
+
+Files Included
+File	Language	Description
+shuffle_string.py	Python	Dynamic typing, list allocation, iteration using enumerate, result reconstructed via ''.join()
+shuffleString.swift	Swift	Static typing, array of Character, index safety using precondition, string rebuilt from [Character]
+
+How to Run
+Python
+python shuffle_string.py
+
+Swift (on Mac / Swift Toolchain)
+swift shuffleString.swift
+
+Learning Focus
+
+Through this implementation I compared:
+
+Typing behavior (dynamic vs static)
+
+Memory behavior (GC + reference counting vs ARC)
+
+Syntax differences for loops, arrays, and string handling
+
+Error-checking and safety mechanisms
+
+Expected Output
+rat
